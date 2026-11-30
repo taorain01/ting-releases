@@ -1,9 +1,9 @@
 {
-  "latestVersion": "2.4.5",
-  "versionCode": 20405,
-  "releaseNotes": "Thêm tab Công việc (lịch đăng kênh YouTube, hẹn giờ nhắc làm video hằng ngày, tự động đồng bộ lịch công khai từ RainderPlaylist) và tinh gọn điều hướng Cá nhân / Nhóm.",
-  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.4.5.apk",
-  "apkSize": 18307557,
-  "apkSha256": "2346154eb5f0cb6bc3d00e05ae10c6eaf3bc67a399e91aefe5a382c97a73d0c0",
+  "latestVersion": "2.4.6",
+  "versionCode": 20406,
+  "releaseNotes": "Nâng cấp tìm kiếm realtime tức thì toàn app (bỏ dấu tiếng Việt, nút xoá nhanh, báo kết quả ngay khi không tìm thấy), đồng bộ đa kênh Tạo Rain & Mỹ Từ Short Drama, và cải thiện đăng nhập Google.",
+  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.4.6.apk",
+  "apkSize": 18341868,
+  "apkSha256": "5b4cd2b98aa56926cfd50a79cf6cc2f72461a2d35a11666207e2979fd3d7770f",
   "minSupportedVersion": 1
 }
