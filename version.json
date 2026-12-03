@@ -1,9 +1,9 @@
 {
-  "latestVersion": "2.4.6",
-  "versionCode": 20406,
-  "releaseNotes": "Nâng cấp tìm kiếm realtime tức thì toàn app (bỏ dấu tiếng Việt, nút xoá nhanh, báo kết quả ngay khi không tìm thấy), đồng bộ đa kênh Tạo Rain & Mỹ Từ Short Drama, và cải thiện đăng nhập Google.",
-  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.4.6.apk",
-  "apkSize": 18341868,
-  "apkSha256": "5b4cd2b98aa56926cfd50a79cf6cc2f72461a2d35a11666207e2979fd3d7770f",
+  "latestVersion": "2.4.7",
+  "versionCode": 20407,
+  "releaseNotes": "Thêm thông báo realtime qua FCM khi phiên chat AI trên PC hoàn tất lúc bạn rời máy, hộp thư Phiên AI trong chuông thông báo và tùy chỉnh chế độ rời PC trong Cài đặt.",
+  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.4.7.apk",
+  "apkSize": 18578633,
+  "apkSha256": "7a0a3cfe2abdaf96bb3ce0efda19aafa7a44f4b741fb80e5ab863b88d7d36356",
   "minSupportedVersion": 1
 }
