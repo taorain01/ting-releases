@@ -1,9 +1,9 @@
 {
-  "latestVersion": "2.4.7",
-  "versionCode": 20407,
-  "releaseNotes": "Thêm thông báo realtime qua FCM khi phiên chat AI trên PC hoàn tất lúc bạn rời máy, hộp thư Phiên AI trong chuông thông báo và tùy chỉnh chế độ rời PC trong Cài đặt.",
-  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.4.7.apk",
-  "apkSize": 18578633,
-  "apkSha256": "7a0a3cfe2abdaf96bb3ce0efda19aafa7a44f4b741fb80e5ab863b88d7d36356",
+  "latestVersion": "2.4.8",
+  "versionCode": 20408,
+  "releaseNotes": "Sua loi dang nhap Google tren Windows profile moi, toi uu thong bao day Antigravity tuc thi tren Android 14-16 theo thu muc + ten chat va loc bo task hen gio tu dong.",
+  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.4.8.apk",
+  "apkSize": 18588392,
+  "apkSha256": "8d97647d7a73721fa7d8866461309ebfb2d167f856aa90286a2c918e59ce19c1",
   "minSupportedVersion": 1
 }
