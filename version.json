@@ -1,9 +1,9 @@
 {
-  "latestVersion": "2.5.0",
-  "versionCode": 20500,
-  "releaseNotes": "Bổ sung tab vận hành ShopCuaAi (sức khỏe 7 dịch vụ, tiền thật vào hệ thống, gói tháng bảo hành, truy cập Web/Bot Tele) cùng kênh thông báo thứ 7 Tin nhắn khách hàng và Hộp thư trực tiếp 24/7.",
-  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.0.apk",
-  "apkSize": 20929734,
-  "apkSha256": "1168dbf3cc5ec5fe85b69c4972fc932864d8afe70ec07eaa6ad4031c32c01b0a",
+  "latestVersion": "2.5.1",
+  "versionCode": 20501,
+  "releaseNotes": "Gộp mục Công việc và ShopCuaAi thành một tab lớn (TB Video và TB ShopCuaAI) trên cả PC và Mobile, tối ưu toàn diện giao diện điện thoại với thẻ nhịp vận hành gọn, KPI 2x2, đọc nhanh biểu đồ, thẻ 3 vùng và ngăn chi tiết Bottom Sheet.",
+  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.1.apk",
+  "apkSize": 20937974,
+  "apkSha256": "01d5069602bb45a733b6f464e88b013e7cbef99b977768b44176855fa25e6120",
   "minSupportedVersion": 1
 }
