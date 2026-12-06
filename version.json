@@ -1,9 +1,9 @@
 {
-  "latestVersion": "2.4.8",
-  "versionCode": 20408,
-  "releaseNotes": "Sua loi dang nhap Google tren Windows profile moi, toi uu thong bao day Antigravity tuc thi tren Android 14-16 theo thu muc + ten chat va loc bo task hen gio tu dong.",
-  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.4.8.apk",
-  "apkSize": 18588392,
-  "apkSha256": "8d97647d7a73721fa7d8866461309ebfb2d167f856aa90286a2c918e59ce19c1",
+  "latestVersion": "2.4.9",
+  "versionCode": 20409,
+  "releaseNotes": "Bo sung 6 kenh thong bao ShopCuaAi 24/7 (chuong dat hang dai, tieng Ting cho nap tien va QR), tach 2 kenh Antigravity im lang va giu nguyen thong bao het han cu.",
+  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.4.9.apk",
+  "apkSize": 20874071,
+  "apkSha256": "67d4cdb28b4935ba777156714aa0d5960ed19b13c7a6cbcc055bea2d58948f26",
   "minSupportedVersion": 1
 }
