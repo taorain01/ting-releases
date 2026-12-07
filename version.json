@@ -1,9 +1,9 @@
 {
-  "latestVersion": "2.5.1",
-  "versionCode": 20501,
-  "releaseNotes": "Gộp mục Công việc và ShopCuaAi thành một tab lớn (TB Video và TB ShopCuaAI) trên cả PC và Mobile, tối ưu toàn diện giao diện điện thoại với thẻ nhịp vận hành gọn, KPI 2x2, đọc nhanh biểu đồ, thẻ 3 vùng và ngăn chi tiết Bottom Sheet.",
-  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.1.apk",
-  "apkSize": 20937974,
-  "apkSha256": "01d5069602bb45a733b6f464e88b013e7cbef99b977768b44176855fa25e6120",
+  "latestVersion": "2.5.2",
+  "versionCode": 20502,
+  "releaseNotes": "Gom nhóm Trung tâm thông báo theo thứ tự ưu tiên (Bot -> Session Chat -> Các kênh -> Tài khoản) và thiết kế thẻ tin nhắn 3 tầng theo nguồn chat (Discord, Web, Tele).",
+  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.2.apk",
+  "apkSize": 20947619,
+  "apkSha256": "42b5f2ef50433230fc14d4d4f9bee55e392023d51e4c8bff9cc7fd919c771e87",
   "minSupportedVersion": 1
 }
