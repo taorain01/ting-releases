@@ -1,9 +1,9 @@
 {
-  "latestVersion": "2.5.2",
-  "versionCode": 20502,
-  "releaseNotes": "Gom nhóm Trung tâm thông báo theo thứ tự ưu tiên (Bot -> Session Chat -> Các kênh -> Tài khoản) và thiết kế thẻ tin nhắn 3 tầng theo nguồn chat (Discord, Web, Tele).",
-  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.2.apk",
-  "apkSize": 20947619,
-  "apkSha256": "42b5f2ef50433230fc14d4d4f9bee55e392023d51e4c8bff9cc7fd919c771e87",
+  "latestVersion": "2.5.3",
+  "versionCode": 20503,
+  "releaseNotes": "Them muc Don & Tin khach thong minh (xem moi don, thong tin khach gui, tin nhan bao hanh 2 chieu), xem chi tiet thong bao day du va sua loi ky tu tieng Viet.",
+  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.3.apk",
+  "apkSize": 20970611,
+  "apkSha256": "aa64f98aa9adf58e2302c87e2f4730a7abecbaf2ebb7c06e4526d0bc9d59e026",
   "minSupportedVersion": 1
 }
