@@ -1,9 +1,9 @@
 {
-  "latestVersion": "2.5.3",
-  "versionCode": 20503,
-  "releaseNotes": "Them muc Don & Tin khach thong minh (xem moi don, thong tin khach gui, tin nhan bao hanh 2 chieu), xem chi tiet thong bao day du va sua loi ky tu tieng Viet.",
-  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.3.apk",
-  "apkSize": 20970611,
-  "apkSha256": "aa64f98aa9adf58e2302c87e2f4730a7abecbaf2ebb7c06e4526d0bc9d59e026",
+  "latestVersion": "2.5.4",
+  "versionCode": 20504,
+  "releaseNotes": "Thêm tab Antigravity trong trung tâm Công việc trên PC và Mobile để tạo phiên chat mới, hỏi đáp và điều khiển trực tiếp Bot Telegram (ShopCuaAi) theo thời gian thực.",
+  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.4.apk",
+  "apkSize": 20997998,
+  "apkSha256": "f0347319fdd27864f2108363476c49411723a8da6816aea30f14fef3f4881075",
   "minSupportedVersion": 1
 }
