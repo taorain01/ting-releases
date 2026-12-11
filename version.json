@@ -1,9 +1,9 @@
 {
-  "latestVersion": "2.5.7",
-  "versionCode": 20507,
-  "releaseNotes": "Giao diện Sứ ngọc gọn hơn trên PC và Android. Rê chuột vào thanh bên PC để mở rộng; rê ra hoặc chọn tab để thu gọn.",
-  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.7.apk",
-  "apkSize": 21095771,
-  "apkSha256": "f4ad35ea9d8a7741425d37b63781fe3617ad8181953824e52b49d676c3382398",
+  "latestVersion": "2.5.8",
+  "versionCode": 20508,
+  "releaseNotes": "Sửa nút Cập nhật ngay trên Android. Nếu bản cũ bị đứng, cấp quyền cài ứng dụng cho Ting rồi quay lại và bấm Cập nhật ngay.",
+  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.8.apk",
+  "apkSize": 21096339,
+  "apkSha256": "7002adc73a414eb9591441c4f190fbb2c25c8276eea3655fdbcf58f5d51cc6ef",
   "minSupportedVersion": 1
 }
