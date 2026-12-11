@@ -1,9 +1,9 @@
 {
-  "latestVersion": "2.5.6",
-  "versionCode": 20506,
-  "releaseNotes": "Fix thong bao, gom nhom chuong bao va dong bo lich kenh.",
-  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.6.apk",
-  "apkSize": 21016229,
-  "apkSha256": "b976183245ce518a47ab13bece917aad5f22cab1db607884388c357290e2e470",
+  "latestVersion": "2.5.7",
+  "versionCode": 20507,
+  "releaseNotes": "Giao diện Sứ ngọc gọn hơn trên PC và Android. Rê chuột vào thanh bên PC để mở rộng; rê ra hoặc chọn tab để thu gọn.",
+  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.7.apk",
+  "apkSize": 21095771,
+  "apkSha256": "f4ad35ea9d8a7741425d37b63781fe3617ad8181953824e52b49d676c3382398",
   "minSupportedVersion": 1
 }
