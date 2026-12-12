@@ -1,9 +1,14 @@
 {
-  "latestVersion": "2.5.9",
-  "versionCode": 20509,
-  "releaseNotes": "Chat theo đơn và hiệu ứng mới trên PC, Android\n\nBấm thông báo tin nhắn để trả lời khách ngay. Bấm thông báo đơn mới để mở hội thoại gắn với đơn, kể cả đơn từ Discord.\n\nTin shop và khách hiển thị ở hai phía, tin đầu ở trên cùng. Nút gửi hiện dấu tích sau khi hệ thống xác nhận.\n\nThêm 10 hiệu ứng cho điều hướng, danh sách và hội thoại. Nút thu gọn thanh bên PC đứng yên khi rê chuột.",
-  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.9.apk",
-  "apkSize": 21101233,
-  "apkSha256": "4835d29f22c51ac09fce08bd4cfddbdd72b715fb5b624a1fca8b84b51e4cbcba",
-  "minSupportedVersion": 1
+  "latestVersion": "2.5.10",
+  "versionCode": 20510,
+  "releaseNotes": "Giao đơn trên Android và PC. Dán key và hướng dẫn vào đúng đơn để gửi cho khách kèm nút Mở đơn.",
+  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.10.apk",
+  "apkSize": 21111922,
+  "apkSha256": "a57787cf3884adee13a7fffbe77f799701431f6d0cb0e744d4a5b8230702ed66",
+  "minSupportedVersion": 1,
+  "legacyApk": {
+    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.10-legacy.apk",
+    "apkSize": 21108647,
+    "apkSha256": "0d8c4abfbc0bb9fa3b6b5167020380d98642402d217dff778d578da3d0544267"
+  }
 }
