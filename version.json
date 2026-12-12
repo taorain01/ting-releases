@@ -1,14 +1,14 @@
 {
-  "latestVersion": "2.5.10",
-  "versionCode": 20510,
-  "releaseNotes": "Giao đơn trên Android và PC. Dán key và hướng dẫn vào đúng đơn để gửi cho khách kèm nút Mở đơn.",
-  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.10.apk",
-  "apkSize": 21111922,
-  "apkSha256": "a57787cf3884adee13a7fffbe77f799701431f6d0cb0e744d4a5b8230702ed66",
+  "latestVersion": "2.5.11",
+  "versionCode": 20511,
+  "releaseNotes": "Xem nguồn xử lý và mã đơn nguồn, liên hệ admin trên Telegram hoặc gửi đơn kèm ghi chú sau khi xem trước. Mở đơn hàng, tin nhắn và thông báo từ biểu tượng loa trên PC và Android.",
+  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.11.apk",
+  "apkSize": 21191466,
+  "apkSha256": "b2a6f469ab1d4ea14ae19f706d640c9a0f7d81a99c5998a2c481e872dd4df129",
   "minSupportedVersion": 1,
   "legacyApk": {
-    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.10-legacy.apk",
-    "apkSize": 21108647,
-    "apkSha256": "0d8c4abfbc0bb9fa3b6b5167020380d98642402d217dff778d578da3d0544267"
+    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.11-legacy.apk",
+    "apkSize": 21187008,
+    "apkSha256": "fdb44dab086bf7a625e2f5dd16bb0a9a62865f1990bbdeb03cea6a1d61aacf50"
   }
 }
