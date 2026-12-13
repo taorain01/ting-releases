@@ -1,14 +1,14 @@
 {
-  "latestVersion": "2.5.12",
-  "versionCode": 20512,
-  "releaseNotes": "Chạm vào thông báo để mở đúng đơn hàng, tin nhắn hoặc nội dung được báo. Ting! cuộn đến và đánh dấu tin nhắn đã chọn. Trên Android, ô trả lời và nút gửi tự nâng lên trên bàn phím, kể cả khi xoay ngang màn hình.",
-  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.12.apk",
-  "apkSize": 21192566,
-  "apkSha256": "96507c8bbe7ee5eff2e648aa5820650409ba88a134a7dc7d99a9925e3d8b74af",
+  "latestVersion": "2.5.13",
+  "versionCode": 20513,
+  "releaseNotes": "Hộp thư nhóm theo khách trên PC và điện thoại, hiển thị số đơn, kênh liên hệ và trạng thái đã xem khi có xác nhận. Trả lời nhanh qua tài khoản Telegram cá nhân đã kết nối. Sửa mô tả sản phẩm ngay từ đơn hàng và đồng bộ khách đang theo dõi.\n\nAPK tương thích cho máy dùng bản cũ (legacy) — https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.13-legacy.apk",
+  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.13.apk",
+  "apkSize": 21203392,
+  "apkSha256": "23dc4465c4e1dc1a534daaff651ac59b981a9bef8356393bb928a41c3676fa40",
   "minSupportedVersion": 1,
   "legacyApk": {
-    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.12-legacy.apk",
-    "apkSize": 21187008,
-    "apkSha256": "6871262d85cbdd1bb5cbf0a6e5339b10f6c973735aa503190ed9e6c371ca3a0a"
+    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.13-legacy.apk",
+    "apkSize": 21209175,
+    "apkSha256": "21a57c2952a9d97c96f338e007eb0d3ffd2b5662e2a8ce280a39de106576c69a"
   }
 }
