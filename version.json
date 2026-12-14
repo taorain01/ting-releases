@@ -1,14 +1,14 @@
 {
-  "latestVersion": "2.5.13",
-  "versionCode": 20513,
-  "releaseNotes": "Hộp thư nhóm theo khách trên PC và điện thoại, hiển thị số đơn, kênh liên hệ và trạng thái đã xem khi có xác nhận. Trả lời nhanh qua tài khoản Telegram cá nhân đã kết nối. Sửa mô tả sản phẩm ngay từ đơn hàng và đồng bộ khách đang theo dõi.\n\nAPK tương thích cho máy dùng bản cũ (legacy) — https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.13-legacy.apk",
-  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.13.apk",
-  "apkSize": 21203392,
-  "apkSha256": "23dc4465c4e1dc1a534daaff651ac59b981a9bef8356393bb928a41c3676fa40",
+  "latestVersion": "2.5.14",
+  "versionCode": 20514,
+  "releaseNotes": "Nhắn thẳng admin nguồn bằng Telegram cá nhân ngay trong khung chat khách, tự nhận đúng admin theo gói hoặc đơn bảo hành. Khóa cứng khung hộp thư không cuộn trang ngoài, bỏ lệch kích cỡ khi di chuột, thêm chuột phải đổi trạng thái (Đã giao, Chờ giao, Đã xem, Chưa xem), quét chọn nhiều mục hàng loạt, tag gói @tên gói đa từ thông minh, xem hội thoại dưới tên khách trên điện thoại, so sánh giá và mô tả nguồn, và tắt thông báo kênh nhạc (giữ nguyên kênh Tạo Rain).",
+  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.14.apk",
+  "apkSize": 21408192,
+  "apkSha256": "81b62ca9d9d5ef5fc81a0ce310b744a3ab736906c44e158ccbc14d3dbef88928",
   "minSupportedVersion": 1,
   "legacyApk": {
-    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.13-legacy.apk",
-    "apkSize": 21209175,
-    "apkSha256": "21a57c2952a9d97c96f338e007eb0d3ffd2b5662e2a8ce280a39de106576c69a"
+    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.14-legacy.apk",
+    "apkSize": 21411482,
+    "apkSha256": "416880cdd24ee5a351da9682a7db5198cfb8b86d48376a220a0b40d5fa7ffcb9"
   }
 }
