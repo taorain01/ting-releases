@@ -1,14 +1,14 @@
 {
-  "latestVersion": "2.5.17",
-  "versionCode": 20517,
-  "releaseNotes": "Thiết kế lại hộp thư ShopCuaAI hợp nhất và chat toàn màn hình: bỏ toàn bộ thanh đầu lặp thừa, bỏ tab Antigravity, bấm Công việc vào thẳng ShopCuaAI (Cần xử lý ở đầu), chạm tin nhắn mở 100% toàn màn hình, tự nhảy tức thì xuống tin mới nhất và bấm Back về đúng màn Đơn hàng / Tin nhắn.",
-  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.17.apk",
-  "apkSize": 21384179,
-  "apkSha256": "d1c6bae91741a4361ce4ed4763c7aa894613af36ecff2213fe4a93551fb2a9f0",
+  "latestVersion": "2.5.18",
+  "versionCode": 20518,
+  "releaseNotes": "Sửa lỗi thanh đầu ShopCuaAI và header chat toàn màn hình trên Android bị dính vào thanh trạng thái, ngăn thông báo, camera đục lỗ và biểu tượng pin; tăng nút chạm lên 40px và đồng bộ chiều cao thanh cử chỉ, bàn phím Android.",
+  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.18.apk",
+  "apkSize": 21386162,
+  "apkSha256": "46655246baa533bdabc4cbe86fe7f35739fd80f0c65eec96b8d5bbdd9a77f79e",
   "minSupportedVersion": 1,
   "legacyApk": {
-    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.17-legacy.apk",
-    "apkSize": 21384179,
-    "apkSha256": "d1c6bae91741a4361ce4ed4763c7aa894613af36ecff2213fe4a93551fb2a9f0"
+    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.18-legacy.apk",
+    "apkSize": 21386162,
+    "apkSha256": "46655246baa533bdabc4cbe86fe7f35739fd80f0c65eec96b8d5bbdd9a77f79e"
   }
 }
