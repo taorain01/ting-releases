@@ -1,14 +1,14 @@
 {
-  "latestVersion": "2.5.22",
-  "versionCode": 20522,
-  "releaseNotes": "Ting! 2.5.22\n\n- Thiết kế lại phần đầu ngăn Đơn hàng và Chat thành 2 dòng gọn gàng: hiển thị đầy đủ tên khách kèm @handle và 2 nhãn phân biệt rõ Đặt qua Web / Bot Tele / Tele cá nhân / Discord cùng trạng thái thanh toán VietQR, Ví Shop, Chờ QR hay Chưa TT.\n- Gom 4 thanh dính chồng chéo vào 1 thanh ngữ cảnh duy nhất có hoạt ảnh xổ xuống và thu gọn mượt 240ms (tự thu gọn khi bật bàn phím), đưa nút đính kèm ảnh lên chung 1 hàng soạn tin và nâng vùng đọc tin thoáng lên gần 78% màn hình (đồng bộ cả Smart Inbox).\n- Sửa triệt để lỗi tràn chữ dọc trên bảng Chi tiết & So sánh gói bằng thẻ nguồn 2 tầng toàn chiều ngang (2 nút Admin và Bot nằm cân đối bên dưới) và loại bỏ hoàn toàn chữ \"null\" khi gói chỉ có 1 nguồn.",
-  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.22.apk",
-  "apkSize": 21411544,
-  "apkSha256": "e24b26ae031cfe1000ac91e6b74e3e896bcdddd52e89d2f5da1bbea018cf3f3e",
+  "latestVersion": "2.5.23",
+  "versionCode": 20523,
+  "releaseNotes": "Ting! 2.5.23\n\n- Thêm nút bật/tắt Chế độ duyệt đơn kho nguồn có bước xác nhận ngay trên thanh đầu ShopCuaAI (PC), thanh trạng thái đầu danh sách Công việc -> ShopCuaAI (Mobile), dòng đầu Menu quản lý và tab Shop mua & Nguồn.\n- Đồng bộ 2 chiều thời gian thực giữa App Ting!, ShopCuaAi API và Bot Discord: bật sẽ giữ nguyên quy trình chờ duyệt; tắt sẽ tự động thanh toán qua ví nguồn nếu đủ, không được sẽ tự động backup lấy QR gói đó gửi về Ting! và reo chuông như bình thường.\n- Giữ nguyên các đơn cũ đang chờ duyệt khi thay đổi chế độ và khóa an toàn 2 lớp (hộp thoại xác nhận trên giao diện + kiểm tra quyền Chủ Shop ở máy chủ).",
+  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.23.apk",
+  "apkSize": 21423778,
+  "apkSha256": "9a945a1d37e07775474ac5352bf81755c92481c6732e780d8f01fd0be11334c7",
   "minSupportedVersion": 1,
   "legacyApk": {
-    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.22-legacy.apk",
-    "apkSize": 21411544,
-    "apkSha256": "e24b26ae031cfe1000ac91e6b74e3e896bcdddd52e89d2f5da1bbea018cf3f3e"
+    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.23-legacy.apk",
+    "apkSize": 21423778,
+    "apkSha256": "9a945a1d37e07775474ac5352bf81755c92481c6732e780d8f01fd0be11334c7"
   }
 }
