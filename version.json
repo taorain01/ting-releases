@@ -1,14 +1,14 @@
 {
-  "latestVersion": "2.5.16",
-  "versionCode": 20516,
-  "releaseNotes": "- Chạm thông báo ShopCuaAI để mở đúng hội thoại, xem trọn tin nhắn và đơn hàng liên quan.\n- Với đơn đủ điều kiện, chọn Duyệt, Dùng ví hoặc Lấy QR ngay trong chat. Ting hỏi xác nhận trước khi cho phép trừ ví nguồn.\n- Đơn thử có QR chữ 0đ. Trạng thái thanh toán và hạn QR được cập nhật ngay trong hội thoại.",
-  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.16.apk",
-  "apkSize": 21371659,
-  "apkSha256": "2e7e985bdd4c38a1fff5f4ef621014ba3a15d7915b924ab0f9f4866642d471ef",
+  "latestVersion": "2.5.17",
+  "versionCode": 20517,
+  "releaseNotes": "Thiết kế lại hộp thư ShopCuaAI hợp nhất và chat toàn màn hình: bỏ toàn bộ thanh đầu lặp thừa, bỏ tab Antigravity, bấm Công việc vào thẳng ShopCuaAI (Cần xử lý ở đầu), chạm tin nhắn mở 100% toàn màn hình, tự nhảy tức thì xuống tin mới nhất và bấm Back về đúng màn Đơn hàng / Tin nhắn.",
+  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.17.apk",
+  "apkSize": 21384179,
+  "apkSha256": "d1c6bae91741a4361ce4ed4763c7aa894613af36ecff2213fe4a93551fb2a9f0",
   "minSupportedVersion": 1,
   "legacyApk": {
-    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.16-legacy.apk",
-    "apkSize": 21375537,
-    "apkSha256": "b158e9a3013294bcce08dfa630c360590054d55fd04e86474a1dae0dbfbdedf5"
+    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.17-legacy.apk",
+    "apkSize": 21384179,
+    "apkSha256": "d1c6bae91741a4361ce4ed4763c7aa894613af36ecff2213fe4a93551fb2a9f0"
   }
 }
