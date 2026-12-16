@@ -1,14 +1,14 @@
 {
-  "latestVersion": "2.5.18",
-  "versionCode": 20518,
-  "releaseNotes": "Sửa lỗi thanh đầu ShopCuaAI và header chat toàn màn hình trên Android bị dính vào thanh trạng thái, ngăn thông báo, camera đục lỗ và biểu tượng pin; tăng nút chạm lên 40px và đồng bộ chiều cao thanh cử chỉ, bàn phím Android.",
-  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.18.apk",
-  "apkSize": 21386162,
-  "apkSha256": "46655246baa533bdabc4cbe86fe7f35739fd80f0c65eec96b8d5bbdd9a77f79e",
+  "latestVersion": "2.5.19",
+  "versionCode": 20519,
+  "releaseNotes": "- Nâng cấp đầy đủ dữ liệu Xem đơn trong chat: hiển thị chính xác toàn bộ đơn hàng của đúng khách đang nhắn, hồ sơ khách, giá bán/giá vốn/lãi, nguồn + @admin + mã đơn nguồn (có nút Copy), đếm ngược + điều khoản bảo hành, thời gian đặt/thanh toán/giao và trọn bộ thông tin khách đã gửi.\n- Thêm nút Tag nhanh đơn hàng vào khung chat (+ Tag trên thanh đơn, + Tag nhanh #ID vào chat trong Xem đơn, hoặc gõ # trong khung soạn tin), giữ an toàn thông tin nguồn khi nhắn khách và tự kèm mã nguồn khi nhắn Admin nguồn.\n- Nâng cấp đồng bộ tin nhắn đã gửi trên Ting!: lưu bộ đệm hộp thư 2 chiều, tải mới trực tiếp shopAnalytics/inbox khi bấm Làm mới và theo dõi mã lệnh gửi (cmdId) để hiện rõ Đang gửi, Đã gửi hoặc lý do lỗi ngay trên tin nhắn.",
+  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.19.apk",
+  "apkSize": 21394323,
+  "apkSha256": "da9e13bf5148370933e56edebd22606e7fe6b54677063c13938116e8edf878a5",
   "minSupportedVersion": 1,
   "legacyApk": {
-    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.18-legacy.apk",
-    "apkSize": 21386162,
-    "apkSha256": "46655246baa533bdabc4cbe86fe7f35739fd80f0c65eec96b8d5bbdd9a77f79e"
+    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.19-legacy.apk",
+    "apkSize": 21394323,
+    "apkSha256": "da9e13bf5148370933e56edebd22606e7fe6b54677063c13938116e8edf878a5"
   }
 }
