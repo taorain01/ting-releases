@@ -1,14 +1,15 @@
 {
-  "latestVersion": "2.5.20",
-  "versionCode": 20520,
-  "releaseNotes": "- Sửa lỗi tin nhắn khách sau khi bấm Đã xong hoặc Chờ nguồn vẫn hiện lại trong mục Cần xử lý; nay biến mất tức thì và chỉ tự động mở lại khi khách nhắn tin mới.\n- Thêm nút 1 chạm ✓ Đã xong và Chờ nguồn ngay trên từng thẻ tin khách hàng trong Cần xử lý, nút ✓ Xong ngay trên thanh đầu khung chat và nút Mở lại trong tab Tin nhắn.\n- Thêm nút 1 chạm ✓ Đã xem cho các luồng Nguồn kho mới nhắn ngay trên thẻ Cần xử lý và thanh đầu khung chat nguồn.",
-  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.20.apk",
-  "apkSize": 21396545,
-  "apkSha256": "bc7ec49d771c48ff809aaf3304704e9f5fa9f6078d86326ab11907ac88032715",
+  "latestVersion": "2.5.21",
+  "versionCode": 20521,
+  "releaseNotes": "Ting! 2.5.21\n\n- Sửa lỗi cập nhật PC bị chờ gần 2 phút khiến tưởng app tự tắt không tự bật lại: loại bỏ hơn 8.000 tệp thư viện di động Capacitor (63 MB) khỏi bộ cài Windows PC, rút thời gian cài ngầm xuống còn vài giây, mở thẳng Ting.exe --updated kèm dự phòng tự mở lại (.onInstSuccess) và hiện thông báo Windows khi đang cài.\n- Tự động đồng bộ tin nhắn mới nhất từ máy chủ Firestore trên điện thoại và PC mỗi khi mở lại app từ nền, chuyển từ Telegram về, mở hội thoại hoặc theo nhịp nhẹ 15 giây khi đang xem ShopCuaAI để không còn bị kẹt tin cũ từ cache.\n- Sửa lỗi giao diện thanh đơn hàng ghim trong khung chat điện thoại bị ép chữ sổ dọc quá nhiều dòng: chia 2 hàng gọn gàng đủ chiều rộng kèm nút Thu gọn / Mở rộng có lưu trạng thái để đọc tin nhắn thoải mái hơn.",
+  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.21.apk",
+  "apkSize": 21399830,
+  "apkSha256": "0efd11ca601c5a05bbd4cf2ec8b592095084a9c068cd1a5094f0a06945c559cc",
   "minSupportedVersion": 1,
   "legacyApk": {
-    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.20-legacy.apk",
-    "apkSize": 21396545,
-    "apkSha256": "bc7ec49d771c48ff809aaf3304704e9f5fa9f6078d86326ab11907ac88032715"
+    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.21-legacy.apk",
+    "apkSize": 21399830,
+    "apkSha256": "0efd11ca601c5a05bbd4cf2ec8b592095084a9c068cd1a5094f0a06945c559cc",
+    "maxSdkVersion": 34
   }
 }
