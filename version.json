@@ -1,14 +1,14 @@
 {
-  "latestVersion": "2.5.19",
-  "versionCode": 20519,
-  "releaseNotes": "- Nâng cấp đầy đủ dữ liệu Xem đơn trong chat: hiển thị chính xác toàn bộ đơn hàng của đúng khách đang nhắn, hồ sơ khách, giá bán/giá vốn/lãi, nguồn + @admin + mã đơn nguồn (có nút Copy), đếm ngược + điều khoản bảo hành, thời gian đặt/thanh toán/giao và trọn bộ thông tin khách đã gửi.\n- Thêm nút Tag nhanh đơn hàng vào khung chat (+ Tag trên thanh đơn, + Tag nhanh #ID vào chat trong Xem đơn, hoặc gõ # trong khung soạn tin), giữ an toàn thông tin nguồn khi nhắn khách và tự kèm mã nguồn khi nhắn Admin nguồn.\n- Nâng cấp đồng bộ tin nhắn đã gửi trên Ting!: lưu bộ đệm hộp thư 2 chiều, tải mới trực tiếp shopAnalytics/inbox khi bấm Làm mới và theo dõi mã lệnh gửi (cmdId) để hiện rõ Đang gửi, Đã gửi hoặc lý do lỗi ngay trên tin nhắn.",
-  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.19.apk",
-  "apkSize": 21394323,
-  "apkSha256": "da9e13bf5148370933e56edebd22606e7fe6b54677063c13938116e8edf878a5",
+  "latestVersion": "2.5.20",
+  "versionCode": 20520,
+  "releaseNotes": "- Sửa lỗi tin nhắn khách sau khi bấm Đã xong hoặc Chờ nguồn vẫn hiện lại trong mục Cần xử lý; nay biến mất tức thì và chỉ tự động mở lại khi khách nhắn tin mới.\n- Thêm nút 1 chạm ✓ Đã xong và Chờ nguồn ngay trên từng thẻ tin khách hàng trong Cần xử lý, nút ✓ Xong ngay trên thanh đầu khung chat và nút Mở lại trong tab Tin nhắn.\n- Thêm nút 1 chạm ✓ Đã xem cho các luồng Nguồn kho mới nhắn ngay trên thẻ Cần xử lý và thanh đầu khung chat nguồn.",
+  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.20.apk",
+  "apkSize": 21396545,
+  "apkSha256": "bc7ec49d771c48ff809aaf3304704e9f5fa9f6078d86326ab11907ac88032715",
   "minSupportedVersion": 1,
   "legacyApk": {
-    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.19-legacy.apk",
-    "apkSize": 21394323,
-    "apkSha256": "da9e13bf5148370933e56edebd22606e7fe6b54677063c13938116e8edf878a5"
+    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.20-legacy.apk",
+    "apkSize": 21396545,
+    "apkSha256": "bc7ec49d771c48ff809aaf3304704e9f5fa9f6078d86326ab11907ac88032715"
   }
 }
