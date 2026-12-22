@@ -1,14 +1,14 @@
 {
-  "latestVersion": "2.5.25",
-  "versionCode": 20525,
-  "releaseNotes": "Ting! 2.5.25\n\n• Xem tất cả đơn của khách trong chat. Chọn đơn để xem gói, giá bán và giá nhập, mã của shop và nguồn, hạn bảo hành. Khi mở chat nguồn, Ting làm nổi bật các tin thuộc đơn đã chọn.\n• Đổi trạng thái hội thoại bằng menu. Đang xử lý có lịch nhắc sau 2 giờ, cho phép đổi hoặc hủy. Hoàn tác Đã xong khôi phục cả trạng thái và lịch nhắc.\n• Xem ảnh và sticker WebP của khách. Mở QR shop thanh toán cho nguồn từ thông báo hoặc đơn hàng.\n• Bổ sung logo cho 42 nền tảng, gồm ACE Music, và cho các kênh bán, nguồn hàng. Trên PC, rê chuột vào tài khoản hoặc mở menu ⋯ để chọn Mở nổi.\n• Thu gọn khung đơn, sửa nút thoát toàn màn hình, giữ ô soạn và nút gửi phía trên bàn phím Android. Cập nhật hiệu ứng nút và thông báo.\n\nAPK tương thích cho máy dùng kênh cũ\nhttps://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.25-legacy.apk",
-  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.25.apk",
-  "apkSize": 21765741,
-  "apkSha256": "5b16d8f2938516cc2e12257a7266383d5be729df4cfc8b52e2982e68ed99cc43",
+  "latestVersion": "2.5.26",
+  "versionCode": 20526,
+  "releaseNotes": "Ting! 2.5.26\n\n• Chọn đơn đã giao rồi bấm Đã gửi trong chat khách hoặc chat nguồn để xem nội dung bàn giao qua bot và web.\n• Sao chép từng tin để đối chiếu với nguồn. Đóng bảng để trở lại đúng cuộc trò chuyện và bản nháp.\n\nAPK tương thích cho máy dùng kênh cũ\nhttps://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.26-legacy.apk",
+  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.26.apk",
+  "apkSize": 21767885,
+  "apkSha256": "89f22da6dad723ed02f6f8ba22d2ea7e169e201c4465b84c461210a469af1339",
   "minSupportedVersion": 1,
   "legacyApk": {
-    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.25-legacy.apk",
-    "apkSize": 21765741,
-    "apkSha256": "5b16d8f2938516cc2e12257a7266383d5be729df4cfc8b52e2982e68ed99cc43"
+    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.26-legacy.apk",
+    "apkSize": 21767885,
+    "apkSha256": "89f22da6dad723ed02f6f8ba22d2ea7e169e201c4465b84c461210a469af1339"
   }
 }
