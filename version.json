@@ -1,14 +1,14 @@
 {
-  "latestVersion": "2.5.26",
-  "versionCode": 20526,
-  "releaseNotes": "Ting! 2.5.26\n\n• Chọn đơn đã giao rồi bấm Đã gửi trong chat khách hoặc chat nguồn để xem nội dung bàn giao qua bot và web.\n• Sao chép từng tin để đối chiếu với nguồn. Đóng bảng để trở lại đúng cuộc trò chuyện và bản nháp.\n\nAPK tương thích cho máy dùng kênh cũ\nhttps://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.26-legacy.apk",
-  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.26.apk",
-  "apkSize": 21767885,
-  "apkSha256": "89f22da6dad723ed02f6f8ba22d2ea7e169e201c4465b84c461210a469af1339",
+  "latestVersion": "2.5.27",
+  "versionCode": 20527,
+  "releaseNotes": "Ting! 2.5.27\n\n• Bấm Trả lời trên thông báo của khách trong Ting hoặc ngay trên thanh thông báo Android. Kiểm tra người nhận và kênh chat trước khi gửi.\n• Tin vừa gửi hiện ngay trong Hộp thư với trạng thái gửi. Khi có tin mới, Ting giữ vị trí con trỏ và phần chữ bạn đang gõ.\n• Nếu gửi lỗi, bạn vẫn thấy tin cần gửi lại và giữ được bản nháp tiếp theo.\n\nAPK tương thích cho máy dùng kênh cũ\nhttps://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.27-legacy.apk",
+  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.27.apk",
+  "apkSize": 21781374,
+  "apkSha256": "4d4678df84935968398f15ed95d00ec2bd1a2bdfe8101ae290e2a62f7a7a9177",
   "minSupportedVersion": 1,
   "legacyApk": {
-    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.26-legacy.apk",
-    "apkSize": 21767885,
-    "apkSha256": "89f22da6dad723ed02f6f8ba22d2ea7e169e201c4465b84c461210a469af1339"
+    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.27-legacy.apk",
+    "apkSize": 21781374,
+    "apkSha256": "4d4678df84935968398f15ed95d00ec2bd1a2bdfe8101ae290e2a62f7a7a9177"
   }
 }
