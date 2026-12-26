@@ -1,14 +1,14 @@
 {
-  "latestVersion": "2.5.27",
-  "versionCode": 20527,
-  "releaseNotes": "Ting! 2.5.27\n\n• Bấm Trả lời trên thông báo của khách trong Ting hoặc ngay trên thanh thông báo Android. Kiểm tra người nhận và kênh chat trước khi gửi.\n• Tin vừa gửi hiện ngay trong Hộp thư với trạng thái gửi. Khi có tin mới, Ting giữ vị trí con trỏ và phần chữ bạn đang gõ.\n• Nếu gửi lỗi, bạn vẫn thấy tin cần gửi lại và giữ được bản nháp tiếp theo.\n\nAPK tương thích cho máy dùng kênh cũ\nhttps://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.27-legacy.apk",
-  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.27.apk",
-  "apkSize": 21781374,
-  "apkSha256": "4d4678df84935968398f15ed95d00ec2bd1a2bdfe8101ae290e2a62f7a7a9177",
+  "latestVersion": "2.5.28",
+  "versionCode": 20528,
+  "releaseNotes": "Ting! 2.5.28\n\n- Trong Công việc, chọn GPT VIPRO để xem key đã bán, tiền thu, giá vốn, lãi gộp và số slot còn lại. Bạn có thể chỉnh giới hạn từng đợt hoặc giữ chỗ cho khách đã trả tiền.\n- Chọn thành viên để gắn với key, xem lời mời và mở thông báo khi khách rời nhóm. Hồ sơ dùng chung với kênh Discord riêng của shop.\n- Hộp thư chia Tin cá nhân và Khách shop. Khi khách vào nhóm hoặc dùng bot, toàn bộ hội thoại chuyển theo. Bạn có thể chuyển lại thủ công.\n\nBản APK tương thích cho kênh cập nhật cũ\nhttps://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.28-legacy.apk",
+  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.28.apk",
+  "apkSize": 21804772,
+  "apkSha256": "7a504fbcf76088e8c81ca4e0974a02143f55e0d7dc1d8f4f1bc7c90f7f82fac3",
   "minSupportedVersion": 1,
   "legacyApk": {
-    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.27-legacy.apk",
-    "apkSize": 21781374,
-    "apkSha256": "4d4678df84935968398f15ed95d00ec2bd1a2bdfe8101ae290e2a62f7a7a9177"
+    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.28-legacy.apk",
+    "apkSize": 21804772,
+    "apkSha256": "7a504fbcf76088e8c81ca4e0974a02143f55e0d7dc1d8f4f1bc7c90f7f82fac3"
   }
 }
