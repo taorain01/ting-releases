@@ -1,14 +1,14 @@
 {
-  "latestVersion": "2.5.30",
-  "versionCode": 20530,
-  "releaseNotes": "Ting! 2.5.30 sửa lỗi người mới nhắn tin chưa xuất hiện trong Hộp thư khi thông báo đến trước dữ liệu đồng bộ. Tin và ảnh đính kèm hiển thị ngay trong hội thoại. Khi đồng bộ xong, Ting dùng phân loại và trạng thái xử lý của shop.\n\nAPK tương thích cho máy dùng bản cũ\nhttps://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.30-legacy.apk",
-  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.30.apk",
-  "apkSize": 21806760,
-  "apkSha256": "42965d238b05a1c35757dbf9c441204cc7a63c9720551de422dd3901eb3bba01",
+  "latestVersion": "2.5.31",
+  "versionCode": 20531,
+  "releaseNotes": "Ting! 2.5.31 thêm công tắc Bản tin GPT · Telegram trong Công việc → GPT VIPRO. Khi bật lại, bot gửi từ giờ chẵn tiếp theo theo giờ Việt Nam. Trong Chỉnh đợt, bạn có thể mở bán không giới hạn hoặc đặt số lượng cho từng đợt.\n\nAPK tương thích cho máy dùng bản cũ\nhttps://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.31-legacy.apk",
+  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.31.apk",
+  "apkSize": 21807822,
+  "apkSha256": "bce372512a607f2ff104cca54cc078e3aa2a92a35bd733bc4de690f6e9e0be7c",
   "minSupportedVersion": 1,
   "legacyApk": {
-    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.30-legacy.apk",
-    "apkSize": 21806760,
-    "apkSha256": "42965d238b05a1c35757dbf9c441204cc7a63c9720551de422dd3901eb3bba01"
+    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.31-legacy.apk",
+    "apkSize": 21807822,
+    "apkSha256": "bce372512a607f2ff104cca54cc078e3aa2a92a35bd733bc4de690f6e9e0be7c"
   }
 }
