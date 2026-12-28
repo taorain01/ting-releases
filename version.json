@@ -1,14 +1,14 @@
 {
-  "latestVersion": "2.5.31",
-  "versionCode": 20531,
-  "releaseNotes": "Ting! 2.5.31 thêm công tắc Bản tin GPT · Telegram trong Công việc → GPT VIPRO. Khi bật lại, bot gửi từ giờ chẵn tiếp theo theo giờ Việt Nam. Trong Chỉnh đợt, bạn có thể mở bán không giới hạn hoặc đặt số lượng cho từng đợt.\n\nAPK tương thích cho máy dùng bản cũ\nhttps://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.31-legacy.apk",
-  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.31.apk",
-  "apkSize": 21807822,
-  "apkSha256": "bce372512a607f2ff104cca54cc078e3aa2a92a35bd733bc4de690f6e9e0be7c",
+  "latestVersion": "2.5.32",
+  "versionCode": 20532,
+  "releaseNotes": "GPT VIPRO hiển thị số key đã bán, doanh thu, giá vốn và lãi gộp theo ngày, 7 ngày, tháng hoặc toàn bộ thời gian. Chọn từng kỳ để xem chi tiết theo gói 1B, 2B và 3B.\r\n\r\nTrong Hộp thư và thông báo, mở ảnh để lưu về máy, kéo, chụm hai ngón hoặc dùng nút phóng to và thu nhỏ. Trên máy tính có thể dùng con lăn chuột.",
+  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.32.apk",
+  "apkSize": 21817828,
+  "apkSha256": "94f3061310741ac4a8184c33a2906efcf47e3656d62f0903f44700ef023c7348",
   "minSupportedVersion": 1,
   "legacyApk": {
-    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.31-legacy.apk",
-    "apkSize": 21807822,
-    "apkSha256": "bce372512a607f2ff104cca54cc078e3aa2a92a35bd733bc4de690f6e9e0be7c"
+    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.32-legacy.apk",
+    "apkSize": 21817828,
+    "apkSha256": "94f3061310741ac4a8184c33a2906efcf47e3656d62f0903f44700ef023c7348"
   }
 }
