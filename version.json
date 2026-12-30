@@ -1,14 +1,14 @@
 {
-  "latestVersion": "2.5.32",
-  "versionCode": 20532,
-  "releaseNotes": "GPT VIPRO hiển thị số key đã bán, doanh thu, giá vốn và lãi gộp theo ngày, 7 ngày, tháng hoặc toàn bộ thời gian. Chọn từng kỳ để xem chi tiết theo gói 1B, 2B và 3B.\r\n\r\nTrong Hộp thư và thông báo, mở ảnh để lưu về máy, kéo, chụm hai ngón hoặc dùng nút phóng to và thu nhỏ. Trên máy tính có thể dùng con lăn chuột.",
-  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.32.apk",
-  "apkSize": 21817828,
-  "apkSha256": "94f3061310741ac4a8184c33a2906efcf47e3656d62f0903f44700ef023c7348",
+  "latestVersion": "2.5.33",
+  "versionCode": 20533,
+  "releaseNotes": "Chủ shop xem số dư, gói, hạn và lượt gọi trong Công việc → GPT VIPRO → Ví token GPT API. Bản tương thích: https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.33-legacy.apk",
+  "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/Ting-2.5.33.apk",
+  "apkSize": 21819558,
+  "apkSha256": "6c81b66d650fc9c3d60c78d1751a09397f35573c484542642ab1d85639153424",
   "minSupportedVersion": 1,
   "legacyApk": {
-    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.32-legacy.apk",
-    "apkSize": 21817828,
-    "apkSha256": "94f3061310741ac4a8184c33a2906efcf47e3656d62f0903f44700ef023c7348"
+    "apkUrl": "https://raw.githubusercontent.com/taorain01/ting-releases/main/compat/Ting-2.5.33-legacy.apk",
+    "apkSize": 21819558,
+    "apkSha256": "6c81b66d650fc9c3d60c78d1751a09397f35573c484542642ab1d85639153424"
   }
 }
